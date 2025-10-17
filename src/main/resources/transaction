@@ -1,0 +1,18 @@
+date|time|description|vendor|amount
+2023-05-01|08:00:00|Monthly Gym Membership|Planet Fitness|-45.00
+2023-05-15|09:30:00|Personal Training Session|Gold's Gym|-60.00
+2023-06-01|07:45:00|Monthly Gym Membership|Planet Fitness|-45.00
+2023-06-10|18:15:00|Yoga Class|Local Yoga Studio|-20.00
+2023-06-20|17:30:00|Massage Therapy|Wellness Spa|-75.00
+2023-07-01|08:00:00|Monthly Gym Membership|Planet Fitness|-45.00
+2023-07-08|10:00:00|CrossFit Drop-in|CrossFit Zone|-25.00
+2023-07-15|12:00:00|Supplements Purchase|GNC|-32.50
+2023-08-01|08:00:00|Monthly Gym Membership|Planet Fitness|-45.00
+2023-08-05|13:30:00|Spin Class|CycleBar|-18.00
+2023-08-18|19:00:00|Invoice 2304 paid|Jane Smith|150.00
+memberId|name|startDate|membershipType|status
+1001|Alice Johnson|2023-01-10|Monthly|Active
+1002|Bob Smith|2023-02-01|Annual|Active
+1003|Cara Lee|2023-03-15|Monthly|Cancelled
+1004|Daniel Wu|2023-05-20|Monthly|Active
+1005|Ella Brown|2023-06-01|Trial|Expired
